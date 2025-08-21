@@ -1,20 +1,23 @@
-# Wiki de Obras Públicas
+# 🏛️ Wiki de Obras Públicas – Painel de Resumo
 
-Bem-vindo à Wiki de Obras Públicas da Prefeitura!  
-Esta wiki centraliza informações resumidas sobre obras, com links diretos para **documentos** e **registros fotográficos**.
-
----
-
-## 📂 Seções Principais
-- [Lista de Obras](./Lista-de-Obras)
-- [Sobre o Projeto](./Sobre-o-Projeto)
-- [Guia de Uso](./Guia-de-Uso)
-- [Equipe Responsável](./Equipe)
+Bem-vindo à **Wiki de Obras Públicas da Prefeitura**!  
+Aqui você encontra um resumo de todas as obras, com **status, links para documentos, fotos e páginas individuais**.
 
 ---
 
-## 🔗 Acesso rápido
-Cada obra tem sua própria página com informações detalhadas, links para documentos e fotos.  
-Veja abaixo um exemplo de navegação:
-- [Escola Municipal Bairro X](./Escola-Municipal-Bairro-X)
-- [Posto de Saúde Bairro Y](./Posto-de-Saude-Bairro-Y)
+## 📊 Resumo Geral das Obras
+
+| Obra | Local | Status | Valor | Documentos | Fotos | Página Wiki |
+|------|-------|--------|-------|------------|-------|------------|
+| 🏫 Escola Municipal Bairro X | Centro | 🚧 Em andamento | R$ 1.200.000 | [docs](https://github.com/sua-prefeitura/docs/blob/main/escola_bairro_x) | [📸 fotos](https://github.com/sua-prefeitura/fotos-obras/tree/main/escola_bairro_x) | [link](./Escola-Municipal-Bairro-X) |
+| 🏥 Posto de Saúde Bairro Y | Bairro Y | ⏳ Planejada | R$ 850.000 | [docs](https://github.com/sua-prefeitura/docs/blob/main/saude_y) | [📸 fotos](https://github.com/sua-prefeitura/fotos-obras/tree/main/saude_y) | [link](./Posto-de-Saude-Bairro-Y) |
+
+---
+
+## 🔎 Como usar o painel
+- **Status**: 🚧 Em andamento | ⏳ Planejada | ✅ Concluída  
+- **Documentos**: links para PDFs, planilhas e relatórios técnicos  
+- **Fotos**: links para repositório com registros fotográficos  
+- **Página Wiki**: link direto para a página individual de cada obra
+
+> 💡 Dica: você pode atualizar esse painel automaticamente via script, lendo planilhas ou JSON.
