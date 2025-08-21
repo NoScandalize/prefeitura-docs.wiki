@@ -1,11 +1,11 @@
-# Wiki de Obras Públicas
+# Obras Públicas - Wiki
 
 Bem-vindo à Wiki de Obras Públicas da Prefeitura.  
-Aqui estão organizadas informações sobre os arquivos armazenados no repositório, de forma resumida e acessível.
+Aqui você encontrará informações organizadas sobre os arquivos disponíveis no repositório, incluindo dados de planejamento, execução e acompanhamento das obras.
 
-## 📂 Estrutura
+## 🔗 Seções principais
 - [Sobre o Projeto](./Sobre-o-Projeto)
-- [Guia de Uso](./Guia-de-Uso)
-- [Lista de Obras](./Lista-de-Obras)
-- [Relatórios e Documentos](./Relatorios)
-- [Equipe Responsável](./Equipe)
+- [Estrutura dos Dados](./Estrutura-dos-Dados)
+- [Obras em Andamento](./Obras-em-Andamento)
+- [Obras Concluídas](./Obras-Concluidas)
+- [Equipe e Contato](./Equipe-e-Contato)
